@@ -1,0 +1,7 @@
+{
+  "type": "preload-native",
+  "name": "Game Mode",
+  "author": "Me",
+  "version": "1.0.0",
+  "entry": "libgamemode.so"
+}
